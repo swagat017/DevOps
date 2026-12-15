@@ -1,2 +1,2 @@
 print()
-input("smth")
+input("smtkjkjmkh")
