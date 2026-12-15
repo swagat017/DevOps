@@ -1,0 +1,15 @@
+{
+    "name": "New Release",
+    "version": "1.0.0",
+    "description": "This is a new release of the application.",
+    "releaseDate": "2024-06-01",
+    "features": [
+        "Feature 1: Improved performance",
+        "Feature 2: New user interface",
+        "Feature 3: Bug fixes"
+    ],
+    "author": {
+        "name": "John Doe",
+        "email": "gmail.com"
+    }
+}
